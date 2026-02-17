@@ -1,0 +1,8 @@
+- name: Movie Time
+  entities:
+    light.living_room:
+      state: on
+      brightness: 50
+    media_player.tv:
+      state: on
+      source: HDMI1
